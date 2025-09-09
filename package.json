@@ -1,0 +1,47 @@
+{
+  "name": "ss-tool",
+  "version": "1.0.0",
+  "description": "智能命令行工具 - 环境变量管理、命令别名、自然语言shell",
+  "main": "src/index.js",
+  "bin": {
+    "ss": "bin/ss.js"
+  },
+  "type": "module",
+  "scripts": {
+    "start": "node bin/ss.js",
+    "dev": "node --watch bin/ss.js",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "lint": "eslint src/**/*.js",
+    "format": "prettier --write src/**/*.js"
+  },
+  "keywords": [
+    "cli",
+    "shell",
+    "environment",
+    "aliases",
+    "natural-language"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^11.1.0",
+    "inquirer": "^9.2.12",
+    "chalk": "^5.3.0",
+    "cosmiconfig": "^8.3.6",
+    "winston": "^3.11.0",
+    "dotenv": "^16.3.1",
+    "shelljs": "^0.8.5",
+    "chokidar": "^3.5.3",
+    "ora": "^7.0.1",
+    "boxen": "^7.1.1"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "eslint": "^8.54.0",
+    "prettier": "^3.1.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
